@@ -2,7 +2,11 @@
 
 一模出八件，哪一穴超差，哪一穴还没测？这份免费练习用一组模拟瓶盖数据，演示如何在 Excel 里把尺寸超差、漏测和公差填错分开处理。
 
-[下载免费 Excel 单页表](https://github.com/qq19074286880/qq19074286880/raw/refs/heads/main/QC-8-Cavity-Sample.xlsx) · [知远质检笔记 · 爱发电主页](https://afdian.com/a/zhiyuanqc)
+**只想练习尺寸判定？** [下载免费 Excel 单页表](https://github.com/qq19074286880/qq19074286880/releases/download/v1.0.0/QC-8-Cavity-Sample.xlsx) · [备用下载与文件说明](https://github.com/qq19074286880/qq19074286880/releases/tag/v1.0.0)
+
+**需要按批次记录和交班？** [查看三张表完整版（19.90 元，单次购买）](https://afdian.com/item/c62b953af90611f19365525400c8052f)。含八穴示例、首件尺寸 80 行、巡检记录 40 行、异常跟踪 40 行。三张表分开填写，按批号和异常单号查找，表间不自动同步。
+
+购买前请先确认能下载样表。完整版是加密 ZIP，爱发电在购买后自动回复解压码，需使用支持 AES 的解压工具。无需订阅，[主页的 5 元月赞助](https://afdian.com/a/zhiyuanqc)不含表格。
 
 ## 先看图纸，再看实测值
 
